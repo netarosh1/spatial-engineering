@@ -1,0 +1,5 @@
+dataset,features,crs,geometry_types,invalid_geometries,null_geometries,empty_geometries,bounds
+parks,2624,EPSG:2039,MultiPolygon,2,0,9,"(175952, 659668, 185428, 672563)"
+noise,4503,EPSG:2039,MultiPolygon,0,0,0,"(175590, 659505, 186405, 672450)"
+streets,8874,EPSG:2039,MultiLineString,0,0,0,"(175848, 659662, 185862, 672416)"
+statistical_areas,184,EPSG:2039,MultiPolygon,0,0,0,"(175809, 659662, 186221, 672590)"
