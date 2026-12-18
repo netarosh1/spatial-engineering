@@ -1,5 +1,5 @@
-configuration,refuges,median_area_m2,within_300m_pct,within_400m_pct
-"C1 polygons, >=50% quiet",659,787,69.2,80.9
-"Whole parks, >=50% quiet",273,1780,66.6,78.5
-"C2 whole parks, >=50%, >=0.5 ha",60,8405,31.1,42.9
-"C4 strict (>=99.9%), >=0.5 ha",21,7975,9.8,14.5
+configuration,refuges,median_area_m2,median_distance_m,within_300m_pct,within_400m_pct
+"C1 polygons, >=50% quiet",659,787,217,65.4,78.2
+"Whole parks, >=50% quiet",273,1780,229,62.6,75.2
+"C2 whole parks, >=50%, >=0.5 ha",60,8405,488,28.7,40.2
+"C4 strict (>=99.9%), >=0.5 ha",21,7975,1057,8.1,12.5
