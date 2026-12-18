@@ -1,11 +1,15 @@
-# Sensory Refuges — Interim GIS Analysis
+# Sensory Refuges — Interim GIS Analysis (Tel Aviv–Yafo)
 
-Run from the project root using `jupyter lab` (or open notebooks in VS Code). Install dependencies with `pip install -r requirements.txt`.
+Code for the interim report "Beyond Distance: Evaluating the Suitability and Spatial Accessibility of Urban Sensory Refuges" (Spatial Data Engineering, 2026–27).
 
-1. `01_data_exploration.ipynb`: inspect CRS, attributes, categories, geometry and coverage.
-2. `02_noise_and_parks.ipynb`: spatial intersection and category-area summary; classification remains disabled until codes and park types are verified.
-3. `03_accessibility_scenarios.ipynb`: simplified street-sample Euclidean accessibility and a hypothetical park scenario; requires verified classification.
+Run from the project root with `jupyter lab` (or VS Code). Install dependencies with `pip install -r requirements.txt`. Run the notebooks in order; each one reads the outputs of the previous one.
 
-The `data/raw` folder contains the four user-exported GeoPackages. The parks file has multiple layers; use `layer="green_areas"` explicitly. Results save under `outputs/` when notebooks run.
+1. `01_data_exploration.ipynb`: data audit (feature counts, CRS, invalid and empty geometries, park types, noise codes).
+2. `02_noise_and_parks.ipynb`: repairs invalid park geometries, overlays parks with noise polygons (louder code wins where polygons overlap) and calculates the quiet share (≤55 dB) of each park.
+3. `03_accessibility_scenarios.ipynb`: samples street points every 100 m, keeps points above 65 dB, calculates straight-line distance to the nearest refuge, compares configurations C1–C4, aggregates coverage by statistical area, runs the Strauss garden scenario and saves Maps 1 and 2.
 
-**Important:** Municipal `isov3` codes are NOT direct dB values. Do not infer their order or thresholds without official metadata. The current notebooks do not make claims of autism-specific sensory suitability.
+Noise codes (`isov3`) were translated with the layer legend in the municipal ArcGIS REST directory: 1 = ≤55, 2 = 55–60, 3 = 60–65, 4 = 65–70, 5 = 70–75, 6 = >75 dB(A). The metric and observation period are not stated in the metadata.
+
+Data: Tel Aviv–Yafo Municipality GIS (layers 551, 786, 507, 512), exported as GeoPackages to `data/raw`. Results are saved under `outputs/`.
+
+The analysis measures access to relatively quiet green space; it does not establish that any site is sensorily suitable for a given autistic person.
