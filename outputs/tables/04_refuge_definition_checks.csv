@@ -1,0 +1,6 @@
+﻿Definition,Refuges,Median distance (m),Covered origins,Coverage (%)
+C2 baseline,60,479.9091610657105,1357,41.42246642246643
+Quiet share >=80%,44,703.0511809019476,934,28.51037851037851
+"C2, distance to the quiet part of the park",60,489.4070844405764,1309,39.95726495726496
+C2 with a contiguous quiet patch >=0.5 ha,30,843.8025083434127,717,21.886446886446887
+"C2 with a contiguous quiet patch >=0.5 ha, distance to the patch",30,852.0770908871865,681,20.78754578754579
