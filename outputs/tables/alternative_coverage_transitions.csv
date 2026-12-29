@@ -1,0 +1,5 @@
+Configuration,Newly covered,No longer covered,Net coverage change (origins),Net coverage change (pp),Priority origins gained,Priority origins lost
+C5,498,0,498,15.201465201465197,63,0
+C6,116,618,-502,-15.323565323565324,15,2
+C7,376,245,131,3.9987789987789957,66,0
+C8,1096,111,985,30.067155067155067,201,0
